@@ -1,0 +1,13 @@
+{
+  "name": "alansari-tech",
+  "owner": {
+    "name": "Alansari.Tech"
+  },
+  "plugins": [
+    {
+      "name": "alansari-ig-check",
+      "source": "./",
+      "description": "Arabic Instagram account audit skill by Alansari.Tech: recommendation eligibility, follower and view diagnosis, and a 30-day growth plan."
+    }
+  ]
+}
